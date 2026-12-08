@@ -50,7 +50,7 @@ Details in [docs/architecture.md](docs/architecture.md).
 | Gateway OS        | Buildroot (optionally Yocto later)        |
 | Communication     | MQTT (Mosquitto broker)                   |
 | Data storage      | SQLite / InfluxDB                         |
-| Visualization     | Grafana                                   |
+| Visualization     | Flask Dashboard                                  |
 
 ## Project structure
 
