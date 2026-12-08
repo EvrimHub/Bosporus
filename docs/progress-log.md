@@ -20,6 +20,20 @@ the board on a breadboard (VCC → 3V3, DATA → D2, GND → GND).
 - Added the code to `src/main.cpp`
 - Flashed a first build to read temperature and humidity
 
+**Why PlatformIO in VS Code**
+
+VS Code is only a text editor. It cannot compile code for the ESP32 or flash it onto the board. PlatformIO is the extension that adds this.
+
+PlatformIO does four things for me:
+- **Toolchain:** it downloads the compiler and the ESP32 framework (Arduino core) automatically. I do not install them by hand.
+- **Libraries:** it fetches libraries such as the DHT sensor library and PubSubClient and pins their versions in `platformio.ini`.
+- **Build and upload:** one click compiles the code and flashes it to the board over USB.
+- **Serial monitor:** it shows the board's output directly in VS Code.
+
+The whole setup lives in one file, `platformio.ini`. It defines the board, the framework and the libraries. Anyone who clones the repository can build the same firmware, so the build is reproducible.
+
+I chose PlatformIO over the Arduino IDE because it fits a professional workflow better: a real project structure, Git-friendly configuration, and the same tool for other boards later.
+
 **Artifacts**
 
 ![Hardware Setup](images/setup-esp32-with-DHT22.jpeg)
